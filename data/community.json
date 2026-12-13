@@ -1,0 +1,1221 @@
+{
+  "corpusCommit": "736055ecb1cecf8a1a739a04ae59545ebcbd44fd",
+  "skeletonCommit": "f9231461bf508e58112e390b3284aa854b1135b7",
+  "nreg": "2341-14",
+  "editionDate": "2026-11-28",
+  "sourceSha256": "eb134ee0ddcfbbf2c7dc6dbfc50c2d7ab06377df36506bbe954c23a2fa3d8d61",
+  "textSha256": "7899a8058e4ba6260fa2ac53ef6c291c8292073f235f9742652704da37cb5894",
+  "articleCount": 566,
+  "records": [
+    {
+      "article": "56",
+      "key": [
+        56
+      ],
+      "code": 560000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 1365,
+      "kind": "range",
+      "role": "rule",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 60,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "шістдесяти"
+    },
+    {
+      "article": "56",
+      "key": [
+        56
+      ],
+      "code": 560000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 1365,
+      "kind": "maximum",
+      "role": "rule",
+      "perDay": true,
+      "excluded": false,
+      "high": {
+        "num": 4,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "чотири"
+    },
+    {
+      "article": "100",
+      "key": [
+        100
+      ],
+      "code": 1000000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 2970,
+      "kind": "range",
+      "role": "rule",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 120,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "ста двадцяти",
+      "low": {
+        "num": 30,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "тридцяти"
+    },
+    {
+      "article": "100",
+      "key": [
+        100
+      ],
+      "code": 1000000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 2,
+      "line": 2970,
+      "kind": "maximum",
+      "role": "rule",
+      "perDay": true,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "123",
+      "key": [
+        123
+      ],
+      "code": 1230000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 3648,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 150,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста п'ятдесяти"
+    },
+    {
+      "article": "124",
+      "key": [
+        124
+      ],
+      "code": 1240000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 3660,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 150,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста п'ятдесяти"
+    },
+    {
+      "article": "125",
+      "key": [
+        125
+      ],
+      "code": 1250000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 3672,
+      "kind": "maximum",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 200,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот"
+    },
+    {
+      "article": "125",
+      "key": [
+        125
+      ],
+      "code": 1250000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 3678,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 150,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста п'ятдесяти"
+    },
+    {
+      "article": "126",
+      "key": [
+        126
+      ],
+      "code": 1260000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 3690,
+      "kind": "maximum",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 200,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот"
+    },
+    {
+      "article": "126-1",
+      "key": [
+        126,
+        1
+      ],
+      "code": 1260100,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 3708,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 150,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста п'ятдесяти"
+    },
+    {
+      "article": "128",
+      "key": [
+        128
+      ],
+      "code": 1280000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 3750,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 150,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста п'ятдесяти"
+    },
+    {
+      "article": "132",
+      "key": [
+        132
+      ],
+      "code": 1320000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 3825,
+      "kind": "maximum",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока"
+    },
+    {
+      "article": "134",
+      "key": [
+        134
+      ],
+      "code": 1340000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 3861,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 100,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста"
+    },
+    {
+      "article": "136",
+      "key": [
+        136
+      ],
+      "code": 1360000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 3918,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 150,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста п'ятдесяти"
+    },
+    {
+      "article": "139",
+      "key": [
+        139
+      ],
+      "code": 1390000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 3969,
+      "kind": "maximum",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 200,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот"
+    },
+    {
+      "article": "145",
+      "key": [
+        145
+      ],
+      "code": 1450000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 4092,
+      "kind": "maximum",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока"
+    },
+    {
+      "article": "164",
+      "key": [
+        164
+      ],
+      "code": 1640000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 4776,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 120,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "ста двадцяти",
+      "low": {
+        "num": 80,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "вісімдесяти"
+    },
+    {
+      "article": "164",
+      "key": [
+        164
+      ],
+      "code": 1640000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 4782,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 120,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста двадцяти"
+    },
+    {
+      "article": "165",
+      "key": [
+        165
+      ],
+      "code": 1650000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 4797,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 120,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "ста двадцяти",
+      "low": {
+        "num": 80,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "вісімдесяти"
+    },
+    {
+      "article": "165",
+      "key": [
+        165
+      ],
+      "code": 1650000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 4803,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 120,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста двадцяти"
+    },
+    {
+      "article": "168",
+      "key": [
+        168
+      ],
+      "code": 1680000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 4836,
+      "kind": "maximum",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока"
+    },
+    {
+      "article": "174",
+      "key": [
+        174
+      ],
+      "code": 1740000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 4941,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 120,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста двадцяти"
+    },
+    {
+      "article": "178",
+      "key": [
+        178
+      ],
+      "code": 1780000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 5025,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 60,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "шістдесяти"
+    },
+    {
+      "article": "179",
+      "key": [
+        179
+      ],
+      "code": 1790000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 5037,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 60,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "шістдесяти"
+    },
+    {
+      "article": "180",
+      "key": [
+        180
+      ],
+      "code": 1800000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5049,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 120,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста двадцяти"
+    },
+    {
+      "article": "185",
+      "key": [
+        185
+      ],
+      "code": 1850000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5148,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 80,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "вісімдесяти"
+    },
+    {
+      "article": "186",
+      "key": [
+        186
+      ],
+      "code": 1860000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5196,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 120,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста двадцяти"
+    },
+    {
+      "article": "190",
+      "key": [
+        190
+      ],
+      "code": 1900000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5316,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 200,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "двохсот"
+    },
+    {
+      "article": "192",
+      "key": [
+        192
+      ],
+      "code": 1920000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5388,
+      "kind": "maximum",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока"
+    },
+    {
+      "article": "193",
+      "key": [
+        193
+      ],
+      "code": 1930000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5409,
+      "kind": "maximum",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока"
+    },
+    {
+      "article": "194",
+      "key": [
+        194
+      ],
+      "code": 1940000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5421,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 120,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста двадцяти"
+    },
+    {
+      "article": "195",
+      "key": [
+        195
+      ],
+      "code": 1950000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 5463,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 120,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "ста двадцяти",
+      "low": {
+        "num": 60,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "шістдесяти"
+    },
+    {
+      "article": "197",
+      "key": [
+        197
+      ],
+      "code": 1970000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 5487,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 120,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста двадцяти"
+    },
+    {
+      "article": "247",
+      "key": [
+        247
+      ],
+      "code": 2470000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 6849,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 200,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот",
+      "low": {
+        "num": 120,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста двадцяти"
+    },
+    {
+      "article": "248",
+      "key": [
+        248
+      ],
+      "code": 2480000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 6861,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 160,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста шістдесяти"
+    },
+    {
+      "article": "263",
+      "key": [
+        263
+      ],
+      "code": 2630000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 7455,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 120,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста двадцяти"
+    },
+    {
+      "article": "319",
+      "key": [
+        319
+      ],
+      "code": 3190000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 8931,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 160,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста шістдесяти"
+    },
+    {
+      "article": "354",
+      "key": [
+        354
+      ],
+      "code": 3540000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9786,
+      "kind": "maximum",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 100,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "ста"
+    },
+    {
+      "article": "354",
+      "key": [
+        354
+      ],
+      "code": 3540000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 9792,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 200,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот",
+      "low": {
+        "num": 100,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста"
+    },
+    {
+      "article": "354",
+      "key": [
+        354
+      ],
+      "code": 3540000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 3,
+      "line": 9798,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 200,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот",
+      "low": {
+        "num": 100,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста"
+    },
+    {
+      "article": "354",
+      "key": [
+        354
+      ],
+      "code": 3540000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 4,
+      "line": 9804,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 160,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста шістдесяти"
+    },
+    {
+      "article": "360",
+      "key": [
+        360
+      ],
+      "code": 3600000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9951,
+      "kind": "maximum",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 120,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "ста двадцяти"
+    },
+    {
+      "article": "366-2",
+      "key": [
+        366,
+        2
+      ],
+      "code": 3660200,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10290,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 150,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста п'ятдесяти"
+    },
+    {
+      "article": "366-2",
+      "key": [
+        366,
+        2
+      ],
+      "code": 3660200,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 10296,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 150,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста п'ятдесяти"
+    },
+    {
+      "article": "366-3",
+      "key": [
+        366,
+        3
+      ],
+      "code": 3660300,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 10311,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 240,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот сорока",
+      "low": {
+        "num": 150,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста п'ятдесяти"
+    },
+    {
+      "article": "368-3",
+      "key": [
+        368,
+        3
+      ],
+      "code": 3680300,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10401,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 200,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот",
+      "low": {
+        "num": 100,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста"
+    },
+    {
+      "article": "368-4",
+      "key": [
+        368,
+        4
+      ],
+      "code": 3680400,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10437,
+      "kind": "range",
+      "role": "sanction",
+      "perDay": false,
+      "excluded": false,
+      "high": {
+        "num": 200,
+        "den": 1,
+        "unit": "hour"
+      },
+      "highPhrase": "двохсот",
+      "low": {
+        "num": 100,
+        "den": 1,
+        "unit": "hour"
+      },
+      "lowPhrase": "ста"
+    }
+  ],
+  "counts": {
+    "range": 35,
+    "sentenceMaximum": 10,
+    "dailyMaximum": 2,
+    "rule": 4,
+    "sanction": 43
+  }
+}
